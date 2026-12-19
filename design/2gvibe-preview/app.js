@@ -21,7 +21,8 @@ const FEATURE = 5528;                                /* Butterfly chime: full sp
 const REVIEWS = [ /* genuine reviews from the WooCommerce store */
   {product: 5528, rating: 5, name: 'Vivek', date: '11 Nov 2026', text: "Last week I was buy this product. This vinch sound is feel good and it's create the positive vibe ...when I enter in my room....i fixed this vinch on my room entrence so if anyone enter in my room, I can know easily with this sound"},
 ];
-const wish = new Set(JSON.parse(localStorage.getItem('gv-wish') || '[]'));
+let wish; try { wish = new Set(JSON.parse(localStorage.getItem('gv-wish') || '[]')); } catch(e) { wish = new Set(); }
+const saveWish = () => { try { localStorage.setItem('gv-wish', JSON.stringify([...wish])); } catch(e) {} };
 let cart = 0;
 
 const ic = {
@@ -45,7 +46,7 @@ function price(p){
 function card(p){
   const alt = p.images[1];
   return `<article class="card">
-    <a class="card-media" href="#/product/${p.id}" aria-label="${esc(p.name)}">
+    <a class="card-media" href="#product-${p.id}" aria-label="${esc(p.name)}">
       <img src="${p.images[0].src}" alt="${esc(p.images[0].alt)}" loading="lazy" width="600" height="600">
       ${alt ? `<img class="alt" src="${alt.src}" alt="" loading="lazy">` : ''}
     </a>
@@ -53,7 +54,7 @@ function card(p){
     <button class="qv" data-qv="${p.id}">Quick view</button>
     <div class="card-body">
       <span class="card-cat">${esc(catName(mainCat(p)))}</span>
-      <a href="#/product/${p.id}" class="card-title">${esc(p.name)}</a>
+      <a href="#product-${p.id}" class="card-title">${esc(p.name)}</a>
       ${stars(p) || '<span class="no-rev"></span>'}
       <div class="card-foot">${price(p)}<button class="btn btn-ghost" data-add="${p.id}">Add to cart</button></div>
     </div>
@@ -78,12 +79,12 @@ function home(){
         <span class="eyebrow">Handpicked in Chennai</span>
         <h1 id="h1">Wind chimes for a <em>calmer</em> home</h1>
         <p class="lead">Golden pipes, soft bells and wooden tops – made for balconies, gardens and doorways. Wind chimes from ${inr(Math.min(...chimes.map(p=>p.price)))}.</p>
-        <div class="hero-ctas"><a class="btn btn-primary" href="#/shop/wind-chimes">Shop wind chimes</a><a class="btn btn-ghost" href="#/shop/gift-collections">Gifts &amp; return gifts</a></div>
+        <div class="hero-ctas"><a class="btn btn-primary" href="#shop-wind-chimes">Shop wind chimes</a><a class="btn btn-ghost" href="#shop-gift-collections">Gifts &amp; return gifts</a></div>
         <div class="hero-trust"><span>${ic.truck}Free shipping on ₹999+</span><span>${ic.ret}30-day returns</span><span>${ic.chat}WhatsApp support</span></div>
       </div>
       <div class="hero-media">
         <img src="${IMG.hero}" alt="Golden Love wind chimes hanging in a garden" fetchpriority="high">
-        <a class="hero-chip" href="#/product/5015"><strong>Golden Love Wind Chime</strong>${inr(byId(5015).price)} · Shop now →</a>
+        <a class="hero-chip" href="#product-5015"><strong>Golden Love Wind Chime</strong>${inr(byId(5015).price)} · Shop now →</a>
       </div>
     </div>
   </section>
@@ -99,16 +100,16 @@ function home(){
 
   <section class="sec" aria-labelledby="h-cat">
     <div class="wrap">
-      <div class="sec-head"><div><span class="eyebrow">Collections</span><h2 id="h-cat">Shop by category</h2><div class="rule"></div></div><a class="link-arrow" href="#/shop">View all</a></div>
+      <div class="sec-head"><div><span class="eyebrow">Collections</span><h2 id="h-cat">Shop by category</h2><div class="rule"></div></div><a class="link-arrow" href="#shop">View all</a></div>
       <div class="cats">${catTiles.map(([s,img]) => { const c = CATS.find(x=>x.slug===s); return `
-        <a class="cat" href="#/shop/${s}"><img src="${img}" alt="" loading="lazy"><div class="cat-label"><h3>${esc(c.name)}</h3><small>${c.count} products</small></div></a>`; }).join('')}
+        <a class="cat" href="#shop-${s}"><img src="${img}" alt="" loading="lazy"><div class="cat-label"><h3>${esc(c.name)}</h3><small>${c.count} products</small></div></a>`; }).join('')}
       </div>
     </div>
   </section>
 
   <section class="sec" style="padding-top:0" aria-labelledby="h-best">
     <div class="wrap">
-      <div class="sec-head"><div><span class="eyebrow">Most loved</span><h2 id="h-best">Best sellers</h2><div class="rule"></div></div><a class="link-arrow" href="#/shop">Shop all</a></div>
+      <div class="sec-head"><div><span class="eyebrow">Most loved</span><h2 id="h-best">Best sellers</h2><div class="rule"></div></div><a class="link-arrow" href="#shop">Shop all</a></div>
       <div class="grid">${BEST.map(id => card(byId(id))).join('')}</div>
     </div>
   </section>
@@ -123,7 +124,7 @@ function home(){
           <p style="margin:0;opacity:.9">${esc(f.short)}</p>
           <ul>${f.specs.filter(s=>['Size','Includes','Material'].includes(s[0])).map(s=>`<li><span><b style="font-weight:500">${esc(s[0])}:</b> ${esc(s[1])}</span></li>`).join('')}</ul>
           <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap">${price(f)}${f.reviews?`<span style="opacity:.85;font-size:14px">★ ${f.rating.toFixed(1)} · ${f.reviews} review</span>`:''}</div>
-          <div class="hero-ctas"><a class="btn btn-gold" href="#/product/${f.id}">View product</a><a class="btn btn-light" href="#/shop/wind-chimes">All ${chimes.length} wind chimes</a></div>
+          <div class="hero-ctas"><a class="btn btn-gold" href="#product-${f.id}">View product</a><a class="btn btn-light" href="#shop-wind-chimes">All ${chimes.length} wind chimes</a></div>
         </div>
       </div>
     </div>
@@ -137,7 +138,7 @@ function home(){
         <h2 id="h-gift">Thoughtful gifts &amp; return gifts</h2>
         <p class="lead">Wind chimes for a housewarming, and Murugan Vel packs of 10 for return gifts – ready to give.</p>
         <div class="occasions"><span class="chip">Housewarming</span><span class="chip">Griha pravesh</span><span class="chip">Festivals</span><span class="chip">Return gifts</span><span class="chip">New beginnings</span></div>
-        <div class="hero-ctas"><a class="btn btn-primary" href="#/shop/gift-collections">Shop gifts</a><a class="btn btn-ghost" href="#/product/5733">Pack of 10 · ${inr(byId(5733).price)}</a></div>
+        <div class="hero-ctas"><a class="btn btn-primary" href="#shop-gift-collections">Shop gifts</a><a class="btn btn-ghost" href="#product-5733">Pack of 10 · ${inr(byId(5733).price)}</a></div>
       </div>
     </div>
   </section>
@@ -174,7 +175,7 @@ function home(){
       <div style="display:grid;gap:16px">${REVIEWS.map(r => { const p = byId(r.product); return `
         <figure class="review" style="margin:0"><span class="stars"><i aria-hidden="true">★★★★★</i>${r.rating}.0</span>
           <p>“${esc(r.text)}”</p>
-          <footer><img src="${p.images[0].thumb}" alt="" width="44" height="44" style="border-radius:6px"><div><b style="font-weight:500;color:var(--charcoal)">${esc(r.name)}</b> · ${r.date}<br><a href="#/product/${p.id}" style="text-decoration:underline">${esc(p.name)}</a></div></footer></figure>`; }).join('')}
+          <footer><img src="${p.images[0].thumb}" alt="" width="44" height="44" style="border-radius:6px"><div><b style="font-weight:500;color:var(--charcoal)">${esc(r.name)}</b> · ${r.date}<br><a href="#product-${p.id}" style="text-decoration:underline">${esc(p.name)}</a></div></footer></figure>`; }).join('')}
         <p class="note">Design note: only one customer review is live today. This block is built to show 3 reviews in a slider once more come in – ask buyers for reviews via WhatsApp after delivery.</p>
       </div>
     </div>
@@ -216,7 +217,7 @@ function shop(slug){
   state.cats = new Set(slug ? [slug] : []);
   const title = slug ? catName(slug) : 'Shop all';
   return `<div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span>/</span>${slug?`<a href="#/shop">Shop</a><span>/</span>${esc(title)}`:'Shop'}</nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a><span>/</span>${slug?`<a href="#shop">Shop</a><span>/</span>${esc(title)}`:'Shop'}</nav>
     <div class="plp-head"><h1 style="font-size:clamp(34px,4vw,52px)">${esc(title)}</h1></div>
     <div class="plp">
       <aside class="filters" aria-label="Filters" id="filtersDesk">${filtersHTML('d')}</aside>
@@ -251,7 +252,7 @@ function product(id){
   const revs = REVIEWS.filter(r => r.product===p.id);
   const ship = p.price >= 999 ? 'Free shipping on this item' : `Free shipping on orders ₹999+ (₹49 below)`;
   return `<div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="#/">Home</a><span>/</span><a href="#/shop/${cat}">${esc(catName(cat))}</a><span>/</span>${esc(p.name)}</nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a><span>/</span><a href="#shop-${cat}">${esc(catName(cat))}</a><span>/</span>${esc(p.name)}</nav>
     <div class="pdp">
       <div class="gallery">
         <div class="thumbs" role="tablist" aria-label="Product images">${p.images.map((im,i)=>`<button data-img="${i}" aria-current="${i===0}" aria-label="Image ${i+1}"><img src="${im.thumb}" alt=""></button>`).join('')}</div>
@@ -321,10 +322,12 @@ function schema(p, crumbs){
 
 /* ---------- router ---------- */
 function route(){
-  const h = location.hash.replace(/^#\/?/,'').split('/');
+  /* Plain #name routes: #home, #shop, #shop-<category>, #product-<id> */
+  const h = location.hash.replace(/^#\/?/,'');
   document.body.classList.remove('on-pdp');
-  if (h[0]==='shop'){ main.innerHTML = shop(h[1]); $('#sort').value = state.sort; renderResults(); schema(null,[['Home','https://2gvibe.com/'],['Shop','https://2gvibe.com/shop/']]); }
-  else if (h[0]==='product'){ const p = byId(+h[1]) || byId(FEATURE); main.innerHTML = product(p.id); document.body.classList.add('on-pdp'); schema(p,[['Home','https://2gvibe.com/'],[catName(p.cats[0]),'https://2gvibe.com/product-category/'+p.cats[0]+'/'],[p.name,p.url]]); }
+  const m = h.match(/^product-(\d+)$/);
+  if (h==='shop' || h.startsWith('shop-')){ const slug = h.slice(5) || undefined; main.innerHTML = shop(slug); $('#sort').value = state.sort; renderResults(); schema(null,[['Home','https://2gvibe.com/'],['Shop','https://2gvibe.com/shop/']]); }
+  else if (m){ const p = byId(+m[1]) || byId(FEATURE); main.innerHTML = product(p.id); document.body.classList.add('on-pdp'); schema(p,[['Home','https://2gvibe.com/'],[catName(p.cats[0]),'https://2gvibe.com/product-category/'+p.cats[0]+'/'],[p.name,p.url]]); }
   else { main.innerHTML = home(); schema(null,[['Home','https://2gvibe.com/']]); }
   window.scrollTo(0,0);
   syncBadges();
@@ -338,20 +341,20 @@ function quickView(p){
   const m=$('#qv');
   m.innerHTML=`<div class="modal-box"><button class="icon-btn modal-close" data-close aria-label="Close">✕</button><img src="${p.images[0].src}" alt="${esc(p.images[0].alt)}">
    <div class="mb"><span class="eyebrow">${esc(catName(mainCat(p)))}</span><h2 style="font-size:30px">${esc(p.name)}</h2>${stars(p)}${price(p)}<p class="muted" style="margin:0">${esc(p.short||'')}</p>
-   <button class="btn btn-primary" data-add="${p.id}">Add to cart</button><a class="link-arrow" href="#/product/${p.id}" data-close style="align-self:flex-start">View full details</a></div></div>`;
+   <button class="btn btn-primary" data-add="${p.id}">Add to cart</button><a class="link-arrow" href="#product-${p.id}" data-close style="align-self:flex-start">View full details</a></div></div>`;
   m.setAttribute('open',''); $('.modal-close',m).focus();
 }
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-wish],[data-qv],[data-add],[data-buy],[data-open],[data-close],[data-img],[data-q],[data-unc],[data-unp],#clearM');
   if (!t) { if (e.target.id==='qv') $('#qv').removeAttribute('open'); return; }
   const d = t.dataset;
-  if (d.wish){ const id=+d.wish; wish.has(id)?wish.delete(id):wish.add(id); localStorage.setItem('gv-wish',JSON.stringify([...wish])); t.setAttribute('aria-pressed',wish.has(id)); syncBadges(); toast(wish.has(id)?'Saved to wishlist':'Removed from wishlist'); }
+  if (d.wish){ const id=+d.wish; wish.has(id)?wish.delete(id):wish.add(id); saveWish(); t.setAttribute('aria-pressed',wish.has(id)); syncBadges(); toast(wish.has(id)?'Saved to wishlist':'Removed from wishlist'); }
   if (d.qv) quickView(byId(+d.qv));
   if (d.add){ cart += +( $('#qty')?.value || 1 ); syncBadges(); toast('Added to cart (preview)'); }
   if (d.buy) toast('Buy now → goes straight to checkout (preview)');
   if (d.open) $('#'+d.open).setAttribute('open','');
   if ('close' in d) { t.closest('.drawer,.modal')?.removeAttribute('open'); }
-  if (d.img){ const p=byId(+location.hash.split('/')[2])||byId(FEATURE); const im=p.images[+d.img]; $('#mainImg').src=im.src; document.querySelectorAll('.thumbs button').forEach(b=>b.setAttribute('aria-current',b===t)); }
+  if (d.img){ const p=byId(+(location.hash.match(/product-(\d+)/)||[])[1])||byId(FEATURE); const im=p.images[+d.img]; $('#mainImg').src=im.src; document.querySelectorAll('.thumbs button').forEach(b=>b.setAttribute('aria-current',b===t)); }
   if (d.q){ const q=$('#qty'); q.value=Math.max(1,(+q.value||1)+ +d.q); }
   if (d.unc){ state.cats.delete(d.unc); renderResults(); }
   if ('unp' in d){ state.price='all'; renderResults(); }
@@ -364,6 +367,6 @@ document.addEventListener('change', e => {
   if (t.id==='sort'){ state.sort=t.value; renderResults(); }
 });
 document.addEventListener('keydown', e => { if (e.key==='Escape') document.querySelectorAll('.modal[open],.drawer[open]').forEach(m=>m.removeAttribute('open')); });
-window.addEventListener('hashchange', route);
+window.addEventListener('hashchange', () => { if (['main','reviews'].includes(location.hash.slice(1))) { document.getElementById(location.hash.slice(1))?.scrollIntoView(); return; } route(); });
 route();
 })();

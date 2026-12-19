@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2G Vibe – Redesign preview (not live)</title>
+<meta name="claude:search" content="Clickable design preview of a premium home decor and wind chime online store, with a homepage, a filtered shop page and a product page. Ivory and beige background, deep evergreen buttons, muted gold accents and an elegant serif type. Also known as a website redesign mock-up or e-commerce storefront prototype.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,19 +21,19 @@
 <header class="hdr">
   <div class="wrap hdr-in">
     <nav class="nav" aria-label="Main">
-      <a href="#/shop/wind-chimes">Wind Chimes</a>
-      <a href="#/shop/spiritual-religious">Pooja &amp; Idols</a>
-      <a href="#/shop/gift-collections">Gifts</a>
-      <a href="#/shop">Shop All</a>
+      <a href="#shop-wind-chimes">Wind Chimes</a>
+      <a href="#shop-spiritual-religious">Pooja &amp; Idols</a>
+      <a href="#shop-gift-collections">Gifts</a>
+      <a href="#shop">Shop All</a>
     </nav>
     <button class="icon-btn menu-btn" aria-label="Open menu" data-open="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-    <a class="logo" href="#/" aria-label="2G Vibe home">
-      <img src="https://2gvibe.com/wp-content/uploads/2026/04/cropped-2gvibe-logo.png" alt="" width="48" height="48">
+    <a class="logo" href="#home" aria-label="2G Vibe home">
+      <img src="img/logo.png" alt="" width="48" height="48">
       <span>2G Vibe</span>
     </a>
     <div class="hdr-icons">
       <button class="icon-btn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
-      <a class="icon-btn" href="#/shop" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="badge" id="wishCount" hidden>0</span></a>
+      <a class="icon-btn" href="#shop" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="badge" id="wishCount" hidden>0</span></a>
       <button class="icon-btn" aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="badge" id="cartCount" hidden>0</span></button>
     </div>
   </div>
@@ -44,16 +45,16 @@
   <div class="wrap">
     <div class="ftr-grid">
       <div>
-        <div class="logo" style="justify-self:start;margin-bottom:16px"><img src="https://2gvibe.com/wp-content/uploads/2026/04/cropped-2gvibe-logo.png" alt="" width="44" height="44"><span style="color:#fff">2G Vibe</span></div>
+        <div class="logo" style="justify-self:start;margin-bottom:16px"><img src="img/logo.png" alt="" width="44" height="44"><span style="color:#fff">2G Vibe</span></div>
         <p style="margin:0 0 16px;max-width:34ch;opacity:.85">Wind chimes, pooja décor and return gifts from Chennai.</p>
         <p style="margin:0;opacity:.85">14/4A, Orandi Amman Kovil Street, Velachery, Chennai 600042</p>
       </div>
       <div><h4>Shop</h4><ul>
-        <li><a href="#/shop/wind-chimes">Wind Chimes</a></li>
-        <li><a href="#/shop/vastu-feng-shui">Vastu &amp; Feng Shui</a></li>
-        <li><a href="#/shop/spiritual-religious">God Idols &amp; Pooja Décor</a></li>
-        <li><a href="#/shop/car-dashboard-god-idols">Car Dashboard Idols</a></li>
-        <li><a href="#/shop/gift-collections">Gifts &amp; Return Gifts</a></li></ul></div>
+        <li><a href="#shop-wind-chimes">Wind Chimes</a></li>
+        <li><a href="#shop-vastu-feng-shui">Vastu &amp; Feng Shui</a></li>
+        <li><a href="#shop-spiritual-religious">God Idols &amp; Pooja Décor</a></li>
+        <li><a href="#shop-car-dashboard-god-idols">Car Dashboard Idols</a></li>
+        <li><a href="#shop-gift-collections">Gifts &amp; Return Gifts</a></li></ul></div>
       <div><h4>Help</h4><ul>
         <li><a href="https://2gvibe.com/shipping-policy/">Shipping Policy</a></li>
         <li><a href="https://2gvibe.com/refund_returns/">Refund &amp; Returns</a></li>
@@ -78,9 +79,9 @@
 <div class="drawer" id="menu"><div class="scrim" data-close></div><div class="panel" role="dialog" aria-label="Menu">
   <button class="icon-btn" data-close aria-label="Close menu" style="align-self:flex-end">✕</button>
   <nav style="display:grid;gap:18px;font:500 26px/1.2 var(--serif);margin-top:8px">
-    <a href="#/shop/wind-chimes" data-close>Wind Chimes</a><a href="#/shop/vastu-feng-shui" data-close>Vastu &amp; Feng Shui</a>
-    <a href="#/shop/spiritual-religious" data-close>Pooja &amp; Idols</a><a href="#/shop/car-dashboard-god-idols" data-close>Car Dashboard Idols</a>
-    <a href="#/shop/gift-collections" data-close>Gifts &amp; Return Gifts</a><a href="#/shop" data-close>Shop All</a></nav>
+    <a href="#shop-wind-chimes" data-close>Wind Chimes</a><a href="#shop-vastu-feng-shui" data-close>Vastu &amp; Feng Shui</a>
+    <a href="#shop-spiritual-religious" data-close>Pooja &amp; Idols</a><a href="#shop-car-dashboard-god-idols" data-close>Car Dashboard Idols</a>
+    <a href="#shop-gift-collections" data-close>Gifts &amp; Return Gifts</a><a href="#shop" data-close>Shop All</a></nav>
   <div class="panel-foot"><a class="btn btn-primary btn-block" href="https://wa.me/919445511485">WhatsApp us</a></div>
 </div></div>
 <div class="drawer" id="filters"><div class="scrim" data-close></div><div class="panel" role="dialog" aria-label="Filters">

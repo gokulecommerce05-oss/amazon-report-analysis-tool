@@ -2,7 +2,7 @@
 
 A local, clickable preview of the proposed 2gvibe.com redesign. **Nothing on the live site has been changed.**
 
-Products, prices, categories, reviews and policies come from the live store (WooCommerce Store API + policy pages, 19 Dec 2026). Nothing is invented. Images are hot-linked from 2gvibe.com.
+Products, prices, categories, reviews and policies come from the live store (WooCommerce Store API + policy pages, 19 Dec 2026). Nothing is invented. Images are copied from 2gvibe.com into `img/`.
 
 ## How to view
 
@@ -20,7 +20,9 @@ python -m http.server 8765
 
 Then open http://localhost:8765 in Chrome.
 
-Pages: Home `#/` · Shop `#/shop` · Category `#/shop/wind-chimes` · Product `#/product/5528`
+Pages: Home `#home` · Shop `#shop` · Category `#shop-wind-chimes` · Product `#product-5528`
+
+All images are copied into `img/` from the live site, so the preview works offline.
 
 ## 1. Audit of the current site – key problems
 

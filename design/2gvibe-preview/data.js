@@ -1,4 +1,4 @@
-/* Pulled from the live 2gvibe.com WooCommerce Store API on 2026-12-19. Do not edit by hand. */
+/* Pulled from the live 2gvibe.com WooCommerce Store API on 2026-12-19. Images copied locally into img/. */
 window.GV_PRODUCTS=[
  {
   "id": 5751,
@@ -17,28 +17,28 @@ window.GV_PRODUCTS=[
   "specs": [],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71PL-ojx3WL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71PL-ojx3WL._SL1500_-300x300.jpg",
+    "src": "img/71PL-ojx3WL._SL1500_-600x600.jpg",
+    "thumb": "img/71PL-ojx3WL._SL1500_-300x300.jpg",
     "alt": "Golden Lord Murugan Statue with Vel for Home Temple – 20 cm"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71yWlhYUN2L._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71yWlhYUN2L._SL1500_-300x300.jpg",
+    "src": "img/71yWlhYUN2L._SL1500_-600x600.jpg",
+    "thumb": "img/71yWlhYUN2L._SL1500_-300x300.jpg",
     "alt": "Golden Lord Murugan Statue with Vel for Home Temple – 20 cm – view 2"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71bR4bDHSHL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71bR4bDHSHL._SL1500_-300x300.jpg",
+    "src": "img/71bR4bDHSHL._SL1500_-600x600.jpg",
+    "thumb": "img/71bR4bDHSHL._SL1500_-300x300.jpg",
     "alt": "Golden Lord Murugan Statue with Vel for Home Temple – 20 cm – view 3"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/81aMBLehCPL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/81aMBLehCPL._SL1500_-300x300.jpg",
+    "src": "img/81aMBLehCPL._SL1500_-600x600.jpg",
+    "thumb": "img/81aMBLehCPL._SL1500_-300x300.jpg",
     "alt": "Golden Lord Murugan Statue with Vel for Home Temple – 20 cm – view 4"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/81UcpRj9E0L._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/81UcpRj9E0L._SL1500_-300x300.jpg",
+    "src": "img/81UcpRj9E0L._SL1500_-600x600.jpg",
+    "thumb": "img/81UcpRj9E0L._SL1500_-300x300.jpg",
     "alt": "Golden Lord Murugan Statue with Vel for Home Temple – 20 cm – view 5"
    }
   ],
@@ -62,28 +62,28 @@ window.GV_PRODUCTS=[
   "specs": [],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71KPiK0ixtL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71KPiK0ixtL._SL1500_-300x300.jpg",
+    "src": "img/71KPiK0ixtL._SL1500_-600x600.jpg",
+    "thumb": "img/71KPiK0ixtL._SL1500_-300x300.jpg",
     "alt": "Murugan Vel with Peacock Design for Car Dashboard & Pooja Room – 10 cm"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/610YfvrkEZL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/610YfvrkEZL._SL1500_-300x300.jpg",
+    "src": "img/610YfvrkEZL._SL1500_-600x600.jpg",
+    "thumb": "img/610YfvrkEZL._SL1500_-300x300.jpg",
     "alt": "Murugan Vel with Peacock Design for Car Dashboard & Pooja Room – 10 cm – view 2"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71epV0A-abL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71epV0A-abL._SL1500_-300x300.jpg",
+    "src": "img/71epV0A-abL._SL1500_-600x600.jpg",
+    "thumb": "img/71epV0A-abL._SL1500_-300x300.jpg",
     "alt": "Murugan Vel with Peacock Design for Car Dashboard & Pooja Room – 10 cm – view 3"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71bKwD8Uo3L._SL1500_-600x488.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71bKwD8Uo3L._SL1500_-300x300.jpg",
+    "src": "img/71bKwD8Uo3L._SL1500_-600x488.jpg",
+    "thumb": "img/71bKwD8Uo3L._SL1500_-300x300.jpg",
     "alt": "Murugan Vel with Peacock Design for Car Dashboard & Pooja Room – 10 cm – view 4"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71jkcJnCj5L._SL1500_-600x488.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71jkcJnCj5L._SL1500_-300x300.jpg",
+    "src": "img/71jkcJnCj5L._SL1500_-600x488.jpg",
+    "thumb": "img/71jkcJnCj5L._SL1500_-300x300.jpg",
     "alt": "Murugan Vel with Peacock Design for Car Dashboard & Pooja Room – 10 cm – view 5"
    }
   ],
@@ -106,28 +106,28 @@ window.GV_PRODUCTS=[
   "specs": [],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/716L1idbmL._SL1500_-600x450.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/716L1idbmL._SL1500_-300x300.jpg",
+    "src": "img/716L1idbmL._SL1500_-600x450.jpg",
+    "thumb": "img/716L1idbmL._SL1500_-300x300.jpg",
     "alt": "Murugan and Ganesha Idol Set for Car Dashboard – Gold Plated Metal"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/713wA518ZRL._SL1500_-600x450.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/713wA518ZRL._SL1500_-300x300.jpg",
+    "src": "img/713wA518ZRL._SL1500_-600x450.jpg",
+    "thumb": "img/713wA518ZRL._SL1500_-300x300.jpg",
     "alt": "Murugan and Ganesha Idol Set for Car Dashboard – Gold Plated Metal – view 2"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71uBEr3L._SL1500_-600x450.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71uBEr3L._SL1500_-300x300.jpg",
+    "src": "img/71uBEr3L._SL1500_-600x450.jpg",
+    "thumb": "img/71uBEr3L._SL1500_-300x300.jpg",
     "alt": "Murugan and Ganesha Idol Set for Car Dashboard – Gold Plated Metal – view 3"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71c4pkM8-L._SL1500_-600x400.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71c4pkM8-L._SL1500_-300x300.jpg",
+    "src": "img/71c4pkM8-L._SL1500_-600x400.jpg",
+    "thumb": "img/71c4pkM8-L._SL1500_-300x300.jpg",
     "alt": "Murugan and Ganesha Idol Set for Car Dashboard – Gold Plated Metal – view 4"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71J-RLXdXEL._SL1500_-600x480.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71J-RLXdXEL._SL1500_-300x300.jpg",
+    "src": "img/71J-RLXdXEL._SL1500_-600x480.jpg",
+    "thumb": "img/71J-RLXdXEL._SL1500_-300x300.jpg",
     "alt": "Murugan and Ganesha Idol Set for Car Dashboard – Gold Plated Metal – view 5"
    }
   ],
@@ -151,28 +151,28 @@ window.GV_PRODUCTS=[
   "specs": [],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71NVDg9rd1L._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71NVDg9rd1L._SL1500_-300x300.jpg",
+    "src": "img/71NVDg9rd1L._SL1500_-600x600.jpg",
+    "thumb": "img/71NVDg9rd1L._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Vel – Pack of 10 Return Gifts (Gold, 3 inch)"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71hPmiUZ6QL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71hPmiUZ6QL._SL1500_-300x300.jpg",
+    "src": "img/71hPmiUZ6QL._SL1500_-600x600.jpg",
+    "thumb": "img/71hPmiUZ6QL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Vel – Pack of 10 Return Gifts (Gold, 3 inch) – view 2"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71YLNDWNjcL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71YLNDWNjcL._SL1500_-300x300.jpg",
+    "src": "img/71YLNDWNjcL._SL1500_-600x600.jpg",
+    "thumb": "img/71YLNDWNjcL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Vel – Pack of 10 Return Gifts (Gold, 3 inch) – view 3"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71JrwaukpXL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71JrwaukpXL._SL1500_-300x300.jpg",
+    "src": "img/71JrwaukpXL._SL1500_-600x600.jpg",
+    "thumb": "img/71JrwaukpXL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Vel – Pack of 10 Return Gifts (Gold, 3 inch) – view 4"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71Xiw3tzLpL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71Xiw3tzLpL._SL1500_-300x300.jpg",
+    "src": "img/71Xiw3tzLpL._SL1500_-600x600.jpg",
+    "thumb": "img/71Xiw3tzLpL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Vel – Pack of 10 Return Gifts (Gold, 3 inch) – view 5"
    }
   ],
@@ -195,28 +195,28 @@ window.GV_PRODUCTS=[
   "specs": [],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71Br-6HNOAL._SL1500_-600x488.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71Br-6HNOAL._SL1500_-300x300.jpg",
+    "src": "img/71Br-6HNOAL._SL1500_-600x488.jpg",
+    "thumb": "img/71Br-6HNOAL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Statue with Kudai – 12 cm Gold Polyresin Idol"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71GU34QjCoL._SL1500_-1-600x450.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71GU34QjCoL._SL1500_-1-300x300.jpg",
+    "src": "img/71GU34QjCoL._SL1500_-1-600x450.jpg",
+    "thumb": "img/71GU34QjCoL._SL1500_-1-300x300.jpg",
     "alt": "Lord Murugan Statue with Kudai – 12 cm Gold Polyresin Idol – view 2"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71hUl3aWzML._SL1500_-1-600x488.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71hUl3aWzML._SL1500_-1-300x300.jpg",
+    "src": "img/71hUl3aWzML._SL1500_-1-600x488.jpg",
+    "thumb": "img/71hUl3aWzML._SL1500_-1-300x300.jpg",
     "alt": "Lord Murugan Statue with Kudai – 12 cm Gold Polyresin Idol – view 3"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71NEtMNtkL._SL1500_-600x480.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71NEtMNtkL._SL1500_-300x300.jpg",
+    "src": "img/71NEtMNtkL._SL1500_-600x480.jpg",
+    "thumb": "img/71NEtMNtkL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Statue with Kudai – 12 cm Gold Polyresin Idol – view 4"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71N3alAHlYL._SL1500_-600x488.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71N3alAHlYL._SL1500_-300x300.jpg",
+    "src": "img/71N3alAHlYL._SL1500_-600x488.jpg",
+    "thumb": "img/71N3alAHlYL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Statue with Kudai – 12 cm Gold Polyresin Idol – view 5"
    }
   ],
@@ -239,28 +239,28 @@ window.GV_PRODUCTS=[
   "specs": [],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/615100qWbJL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/615100qWbJL._SL1500_-300x300.jpg",
+    "src": "img/615100qWbJL._SL1500_-600x600.jpg",
+    "thumb": "img/615100qWbJL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Car Dashboard Idol with Peacock & Deepam – 8 cm Metal (Green)"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/61kHTk0RCfL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/61kHTk0RCfL._SL1500_-300x300.jpg",
+    "src": "img/61kHTk0RCfL._SL1500_-600x600.jpg",
+    "thumb": "img/61kHTk0RCfL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Car Dashboard Idol with Peacock & Deepam – 8 cm Metal (Green) – view 2"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/61OyaJmzalL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/61OyaJmzalL._SL1500_-300x300.jpg",
+    "src": "img/61OyaJmzalL._SL1500_-600x600.jpg",
+    "thumb": "img/61OyaJmzalL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Car Dashboard Idol with Peacock & Deepam – 8 cm Metal (Green) – view 3"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71M61zzOGL._SL1500_-600x480.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71M61zzOGL._SL1500_-300x300.jpg",
+    "src": "img/71M61zzOGL._SL1500_-600x480.jpg",
+    "thumb": "img/71M61zzOGL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Car Dashboard Idol with Peacock & Deepam – 8 cm Metal (Green) – view 4"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71yVs3A94xL._SL1500_-600x480.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71yVs3A94xL._SL1500_-300x300.jpg",
+    "src": "img/71yVs3A94xL._SL1500_-600x480.jpg",
+    "thumb": "img/71yVs3A94xL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Car Dashboard Idol with Peacock & Deepam – 8 cm Metal (Green) – view 5"
    }
   ],
@@ -283,28 +283,28 @@ window.GV_PRODUCTS=[
   "specs": [],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71YGbWaCCNL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71YGbWaCCNL._SL1500_-300x300.jpg",
+    "src": "img/71YGbWaCCNL._SL1500_-600x600.jpg",
+    "thumb": "img/71YGbWaCCNL._SL1500_-300x300.jpg",
     "alt": "Kudai Murugan Idol with Golden Vel Combo – 12 cm Gold Polyresin"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71GU34QjCoL._SL1500_-600x450.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71GU34QjCoL._SL1500_-300x300.jpg",
+    "src": "img/71GU34QjCoL._SL1500_-600x450.jpg",
+    "thumb": "img/71GU34QjCoL._SL1500_-300x300.jpg",
     "alt": "Kudai Murugan Idol with Golden Vel Combo – 12 cm Gold Polyresin – view 2"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71mR1SVxbyL._SL1500_-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71mR1SVxbyL._SL1500_-300x300.jpg",
+    "src": "img/71mR1SVxbyL._SL1500_-600x600.jpg",
+    "thumb": "img/71mR1SVxbyL._SL1500_-300x300.jpg",
     "alt": "Kudai Murugan Idol with Golden Vel Combo – 12 cm Gold Polyresin – view 3"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71hUl3aWzML._SL1500_-600x488.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71hUl3aWzML._SL1500_-300x300.jpg",
+    "src": "img/71hUl3aWzML._SL1500_-600x488.jpg",
+    "thumb": "img/71hUl3aWzML._SL1500_-300x300.jpg",
     "alt": "Kudai Murugan Idol with Golden Vel Combo – 12 cm Gold Polyresin – view 4"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71rDtEkHKTL._SL1500_-600x479.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71rDtEkHKTL._SL1500_-300x300.jpg",
+    "src": "img/71rDtEkHKTL._SL1500_-600x479.jpg",
+    "thumb": "img/71rDtEkHKTL._SL1500_-300x300.jpg",
     "alt": "Kudai Murugan Idol with Golden Vel Combo – 12 cm Gold Polyresin – view 5"
    }
   ],
@@ -327,28 +327,28 @@ window.GV_PRODUCTS=[
   "specs": [],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71i0HxQvYdL._SL1500_-600x429.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71i0HxQvYdL._SL1500_-300x300.jpg",
+    "src": "img/71i0HxQvYdL._SL1500_-600x429.jpg",
+    "thumb": "img/71i0HxQvYdL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Idol with Vel Combo for Car Dashboard (10 cm + 7 cm)"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/717fDAnV9bL._SL1500_-600x439.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/717fDAnV9bL._SL1500_-300x300.jpg",
+    "src": "img/717fDAnV9bL._SL1500_-600x439.jpg",
+    "thumb": "img/717fDAnV9bL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Idol with Vel Combo for Car Dashboard (10 cm + 7 cm) – view 2"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71uU0vv8wML._SL1500_-600x429.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71uU0vv8wML._SL1500_-300x300.jpg",
+    "src": "img/71uU0vv8wML._SL1500_-600x429.jpg",
+    "thumb": "img/71uU0vv8wML._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Idol with Vel Combo for Car Dashboard (10 cm + 7 cm) – view 3"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71pLchdSGEL._SL1500_-600x429.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71pLchdSGEL._SL1500_-300x300.jpg",
+    "src": "img/71pLchdSGEL._SL1500_-600x429.jpg",
+    "thumb": "img/71pLchdSGEL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Idol with Vel Combo for Car Dashboard (10 cm + 7 cm) – view 4"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/11/71JEq65gYvL._SL1500_-600x439.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/11/71JEq65gYvL._SL1500_-300x300.jpg",
+    "src": "img/71JEq65gYvL._SL1500_-600x439.jpg",
+    "thumb": "img/71JEq65gYvL._SL1500_-300x300.jpg",
     "alt": "Lord Murugan Idol with Vel Combo for Car Dashboard (10 cm + 7 cm) – view 5"
    }
   ],
@@ -402,23 +402,23 @@ window.GV_PRODUCTS=[
   ],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/4-2g-vibe-wind-chime-home-decor-window-Copy-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/4-2g-vibe-wind-chime-home-decor-window-Copy-300x300.jpg",
+    "src": "img/4-2g-vibe-wind-chime-home-decor-window-Copy-600x600.jpg",
+    "thumb": "img/4-2g-vibe-wind-chime-home-decor-window-Copy-300x300.jpg",
     "alt": "Big black metal wind chime hanging by a window in a living room"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/5-2g-vibe-outdoor-garden-wind-chime-pergola-Copy-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/5-2g-vibe-outdoor-garden-wind-chime-pergola-Copy-300x300.jpg",
+    "src": "img/5-2g-vibe-outdoor-garden-wind-chime-pergola-Copy-600x600.jpg",
+    "thumb": "img/5-2g-vibe-outdoor-garden-wind-chime-pergola-Copy-300x300.jpg",
     "alt": "Outdoor wind chime hanging on a garden pergola"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/6-2g-vibe-black-wind-chime-details-silver-wind-catcher-Copy-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/6-2g-vibe-black-wind-chime-details-silver-wind-catcher-Copy-300x300.jpg",
+    "src": "img/6-2g-vibe-black-wind-chime-details-silver-wind-catcher-Copy-600x600.jpg",
+    "thumb": "img/6-2g-vibe-black-wind-chime-details-silver-wind-catcher-Copy-300x300.jpg",
     "alt": "Close-up of black wind chime pipes with silver wind catcher"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/7-2g-vibe-wind-chime-housewarming-gift-Copy-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/7-2g-vibe-wind-chime-housewarming-gift-Copy-300x300.jpg",
+    "src": "img/7-2g-vibe-wind-chime-housewarming-gift-Copy-600x600.jpg",
+    "thumb": "img/7-2g-vibe-wind-chime-housewarming-gift-Copy-300x300.jpg",
     "alt": "Wind chime housewarming gift"
    }
   ],
@@ -484,33 +484,33 @@ window.GV_PRODUCTS=[
   ],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-square-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-square-300x300.jpg",
+    "src": "img/yin-yang-wind-chime-square-600x600.jpg",
+    "thumb": "img/yin-yang-wind-chime-square-300x300.jpg",
     "alt": "Yin Yang metal wind chime with hanging bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-2-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-2-300x300.jpg",
+    "src": "img/yin-yang-wind-chime-2-600x600.jpg",
+    "thumb": "img/yin-yang-wind-chime-2-300x300.jpg",
     "alt": "Yin Yang metal wind chime with golden bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-3-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-3-300x300.jpg",
+    "src": "img/yin-yang-wind-chime-3-600x600.jpg",
+    "thumb": "img/yin-yang-wind-chime-3-300x300.jpg",
     "alt": "Yin Yang metal wind chime with golden bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-4-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-4-300x300.jpg",
+    "src": "img/yin-yang-wind-chime-4-600x600.jpg",
+    "thumb": "img/yin-yang-wind-chime-4-300x300.jpg",
     "alt": "Yin Yang metal wind chime with golden bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-5-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-5-300x300.jpg",
+    "src": "img/yin-yang-wind-chime-5-600x600.jpg",
+    "thumb": "img/yin-yang-wind-chime-5-300x300.jpg",
     "alt": "Yin Yang metal wind chime with golden bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-6-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/yin-yang-wind-chime-6-300x300.jpg",
+    "src": "img/yin-yang-wind-chime-6-600x600.jpg",
+    "thumb": "img/yin-yang-wind-chime-6-300x300.jpg",
     "alt": "Yin Yang metal wind chime with golden bells"
    }
   ],
@@ -577,43 +577,43 @@ window.GV_PRODUCTS=[
   ],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-1-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-1-300x300.jpg",
+    "src": "img/butterfly-wind-chime-1-600x600.jpg",
+    "thumb": "img/butterfly-wind-chime-1-300x300.jpg",
     "alt": "Butterfly wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-2-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-2-300x300.jpg",
+    "src": "img/butterfly-wind-chime-2-600x600.jpg",
+    "thumb": "img/butterfly-wind-chime-2-300x300.jpg",
     "alt": "Butterfly wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-3-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-3-300x300.jpg",
+    "src": "img/butterfly-wind-chime-3-600x600.jpg",
+    "thumb": "img/butterfly-wind-chime-3-300x300.jpg",
     "alt": "Butterfly wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-4-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-4-300x300.jpg",
+    "src": "img/butterfly-wind-chime-4-600x600.jpg",
+    "thumb": "img/butterfly-wind-chime-4-300x300.jpg",
     "alt": "Butterfly wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-5-600x500.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-5-300x300.jpg",
+    "src": "img/butterfly-wind-chime-5-600x500.jpg",
+    "thumb": "img/butterfly-wind-chime-5-300x300.jpg",
     "alt": "Butterfly wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-6-600x500.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-6-300x300.jpg",
+    "src": "img/butterfly-wind-chime-6-600x500.jpg",
+    "thumb": "img/butterfly-wind-chime-6-300x300.jpg",
     "alt": "Butterfly wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-7-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-7-300x300.jpg",
+    "src": "img/butterfly-wind-chime-7-600x600.jpg",
+    "thumb": "img/butterfly-wind-chime-7-300x300.jpg",
     "alt": "Butterfly wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-8-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-8-300x300.jpg",
+    "src": "img/elephant-wind-chime-8-600x600.jpg",
+    "thumb": "img/elephant-wind-chime-8-300x300.jpg",
     "alt": "Elephant wind chime with golden pipes and bells"
    }
   ],
@@ -652,23 +652,23 @@ window.GV_PRODUCTS=[
   "specs": [],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/02/17-600x600.png",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/02/17-300x300.png",
+    "src": "img/17-600x600.png",
+    "thumb": "img/17-300x300.png",
     "alt": "Golden Love wind chime with bells and love charm"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/02/19-600x600.png",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/02/19-300x300.png",
+    "src": "img/19-600x600.png",
+    "thumb": "img/19-300x300.png",
     "alt": "Golden wind chime with bells and pipes – view 2"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/02/wind-chimes-for-Balgonoy-2-600x600.png",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/02/wind-chimes-for-Balgonoy-2-300x300.png",
+    "src": "img/wind-chimes-for-Balgonoy-2-600x600.png",
+    "thumb": "img/wind-chimes-for-Balgonoy-2-300x300.png",
     "alt": "Golden wind chime with bells and pipes – view 3"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/02/wind-chimes-for-Balgony-2-600x600.png",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/02/wind-chimes-for-Balgony-2-300x300.png",
+    "src": "img/wind-chimes-for-Balgony-2-600x600.png",
+    "thumb": "img/wind-chimes-for-Balgony-2-300x300.png",
     "alt": "Golden wind chime with bells and pipes – view 4"
    }
   ],
@@ -736,43 +736,43 @@ window.GV_PRODUCTS=[
   ],
   "images": [
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-1-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-1-300x300.jpg",
+    "src": "img/elephant-wind-chime-1-600x600.jpg",
+    "thumb": "img/elephant-wind-chime-1-300x300.jpg",
     "alt": "Elephant wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-2-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-2-300x300.jpg",
+    "src": "img/elephant-wind-chime-2-600x600.jpg",
+    "thumb": "img/elephant-wind-chime-2-300x300.jpg",
     "alt": "Elephant wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-3-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-3-300x300.jpg",
+    "src": "img/elephant-wind-chime-3-600x600.jpg",
+    "thumb": "img/elephant-wind-chime-3-300x300.jpg",
     "alt": "Elephant wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-4-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-4-300x300.jpg",
+    "src": "img/elephant-wind-chime-4-600x600.jpg",
+    "thumb": "img/elephant-wind-chime-4-300x300.jpg",
     "alt": "Elephant wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-5-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-5-300x300.jpg",
+    "src": "img/elephant-wind-chime-5-600x600.jpg",
+    "thumb": "img/elephant-wind-chime-5-300x300.jpg",
     "alt": "Elephant wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-6-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-6-300x300.jpg",
+    "src": "img/elephant-wind-chime-6-600x600.jpg",
+    "thumb": "img/elephant-wind-chime-6-300x300.jpg",
     "alt": "Elephant wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-7-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-7-300x300.jpg",
+    "src": "img/elephant-wind-chime-7-600x600.jpg",
+    "thumb": "img/elephant-wind-chime-7-300x300.jpg",
     "alt": "Elephant wind chime with golden pipes and bells"
    },
    {
-    "src": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-8-600x600.jpg",
-    "thumb": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-8-300x300.jpg",
+    "src": "img/elephant-wind-chime-8-600x600.jpg",
+    "thumb": "img/elephant-wind-chime-8-300x300.jpg",
     "alt": "Elephant wind chime with golden pipes and bells"
    }
   ],
@@ -797,54 +797,54 @@ window.GV_CATS=[
   "slug": "car-dashboard-god-idols",
   "name": "Car Dashboard God Idols",
   "count": 4,
-  "img": "https://2gvibe.com/wp-content/uploads/2026/11/71i0HxQvYdL._SL1500_.jpg"
+  "img": null
  },
  {
   "slug": "garden-outdoor",
   "name": "Garden & Outdoor Wind Chimes",
   "count": 4,
-  "img": "https://2gvibe.com/wp-content/uploads/2026/10/4-2g-vibe-wind-chime-home-decor-window-Copy.jpg"
+  "img": null
  },
  {
   "slug": "gift-collections",
   "name": "Gifts & Return Gifts",
   "count": 3,
-  "img": "https://2gvibe.com/wp-content/uploads/2026/11/wind-chime-gift-wrapped-gold-ribbon.jpg"
+  "img": null
  },
  {
   "slug": "spiritual-religious",
   "name": "God Idols & Pooja Décor",
   "count": 8,
-  "img": "https://2gvibe.com/wp-content/uploads/2026/11/brass-diya-pooja-plate.jpg"
+  "img": null
  },
  {
   "slug": "home-decor",
   "name": "Home Decor",
   "count": 1,
-  "img": "https://2gvibe.com/wp-content/uploads/2026/11/indian-living-room-home-decor.jpg"
+  "img": null
  },
  {
   "slug": "murugan-idols-vel",
   "name": "Murugan Idols & Vel",
   "count": 5,
-  "img": "https://2gvibe.com/wp-content/uploads/2026/11/71PL-ojx3WL._SL1500_.jpg"
+  "img": null
  },
  {
   "slug": "vastu-feng-shui",
   "name": "Vastu & Feng Shui Wind Chimes",
   "count": 5,
-  "img": "https://2gvibe.com/wp-content/uploads/2026/10/elephant-wind-chime-1.jpg"
+  "img": null
  },
  {
   "slug": "wind-chimes",
   "name": "Wind Chimes",
   "count": 5,
-  "img": "https://2gvibe.com/wp-content/uploads/2026/11/metal-wind-chime-hanging-outdoors.jpg"
+  "img": null
  },
  {
   "slug": "balcony",
   "name": "Wind Chimes for Balcony",
   "count": 5,
-  "img": "https://2gvibe.com/wp-content/uploads/2026/10/butterfly-wind-chime-1.jpg"
+  "img": null
  }
 ];
