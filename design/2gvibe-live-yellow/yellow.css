@@ -1,0 +1,135 @@
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(a/f_25e3098244.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(a/f_25e3098244.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(a/f_2fed1d1b2e.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(a/f_2fed1d1b2e.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(a/f_35841fe72f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(a/f_35841fe72f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(a/f_35841fe72f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(a/f_35841fe72f.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* 2G Vibe light-yellow premium theme - SAMPLE, scoped to draft pages only */
+body, html:root:root:root body{--gv-deep:#1E1B16;--gv-forest:#1E1B16;--gv-brown:#1E1B16;--gv-cream:#FFFDF6;--gv-beige:#FFF6D6;--gv-gold:#E0A100;--gv-gold-dk:#7A5600;--gv-gold-light:#FFE48A;--y-bg:#FFFDF6;--y-butter:#FFF6D6;--y-line:#F1E4B8;--y-sun:#FFC727;--y-sun2:#F2B300;--y-ink:#1E1B16;--y-ink2:#5B5446;--y-mus:#7A5600;--y-foot:#FCEFC2;--y-wa:#1E7A4C}
+html:root:root:root body, html:root:root:root body, html:root:root:root body #page, html:root:root:root body #page, html:root:root:root body .site-content, html:root:root:root body .site-content{background:var(--y-bg)!important}
+html:root:root:root body .topbar, html:root:root:root body .topbar{background:var(--y-sun)!important;color:var(--y-ink)!important}
+html:root:root:root body .topbar *, html:root:root:root body .topbar *{color:var(--y-ink)!important}
+html:root:root:root body .site-header, html:root:root:root body .site-header-inner, html:root:root:root body .site-header .woostify-container,
+html:root:root:root body .site-header, html:root:root:root body .site-header-inner, html:root:root:root body .site-header .woostify-container{background:#FFFFFF!important;border-bottom:1px solid var(--y-line)}
+html:root:root:root body .site-header .primary-navigation>li>a, html:root:root:root body .site-header .primary-navigation>li>a *, html:root:root:root body .site-header .menu-item-text, html:root:root:root body .site-header .woostify-svg-icon,
+html:root:root:root body .site-header .primary-navigation>li>a, html:root:root:root body .site-header .primary-navigation>li>a *, html:root:root:root body .site-header .menu-item-text, html:root:root:root body .site-header .woostify-svg-icon{color:var(--y-ink)!important}
+html:root:root:root body .site-header .primary-navigation>li>a:hover, html:root:root:root body .site-header .primary-navigation>li>a:hover{color:var(--y-mus)!important}
+html:root:root:root body .site-header svg, html:root:root:root body .site-header svg{color:var(--y-ink)}
+/* hero slider */
+body .gvs-cta{background:var(--y-sun)!important;color:var(--y-ink)!important;box-shadow:0 6px 18px rgba(242,179,0,.35)}
+html:root:root:root body .gvs-cta:hover{background:var(--y-sun2)!important}
+html:root:root:root body .gvs-code{color:var(--y-mus)!important}
+html:root:root:root body .gvs button.on{background:var(--y-sun2)!important}
+/* all buttons */
+body .elementor-button, html:root:root:root body .y-btn{background:var(--y-sun)!important;background-image:none!important;color:var(--y-ink)!important;border:0!important;border-radius:999px!important}
+html:root:root:root body .elementor-button:hover{background:var(--y-sun2)!important}
+html:root:root:root body .elementor-button *{color:var(--y-ink)!important}
+/* marquee strip + offer band */
+body .elementor-element-eb4bb26{background:var(--y-ink)!important;background-image:none!important}
+html:root:root:root body .elementor-element-eb4bb26 .offer-item, html:root:root:root body .elementor-element-eb4bb26 *{color:#FFE48A!important}
+html:root:root:root body .elementor-element-27fdb8d{background:var(--y-sun)!important;background-image:none!important}
+html:root:root:root body .elementor-element-27fdb8d::before{display:none!important}
+html:root:root:root body .elementor-element-27fdb8d, html:root:root:root body .elementor-element-27fdb8d *{color:var(--y-ink)!important}
+html:root:root:root body .elementor-element-27fdb8d .elementor-button{background:var(--y-ink)!important;color:#FFF6D6!important}
+html:root:root:root body .elementor-element-27fdb8d .elementor-button *{color:#FFF6D6!important}
+/* headings, prices, product cards */
+body h2, html:root:root:root body h3, html:root:root:root body .elementor-heading-title, html:root:root:root body .pcw-title, html:root:root:root body .pcw-link{color:var(--y-ink)!important}
+html:root:root:root body .price, html:root:root:root body .price *{color:var(--y-ink)!important;font-weight:700}
+html:root:root:root body ul.products li.product{background:#fff;border:1px solid var(--y-line);border-radius:14px;transition:transform .2s,box-shadow .2s}
+html:root:root:root body ul.products li.product:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(122,86,0,.12)}
+html:root:root:root body .loop-add-to-cart-btn{background:var(--y-sun)!important;color:var(--y-ink)!important;border-color:var(--y-sun)!important;border-radius:999px!important}
+html:root:root:root body .loop-add-to-cart-btn:hover{background:var(--y-sun2)!important}
+html:root:root:root body .loop-add-to-cart-btn *{color:var(--y-ink)!important}
+/* footer */
+body .site-footer, html:root:root:root body .site-footer{background:var(--y-foot)!important;color:var(--y-ink)!important;border-top:4px solid var(--y-sun)}
+html:root:root:root body .site-footer *, html:root:root:root body .site-footer *{color:var(--y-ink)!important}
+html:root:root:root body .site-footer a:hover, html:root:root:root body .site-footer a:hover{color:var(--y-mus)!important}
+html:root:root:root body .site-info, html:root:root:root body .site-info{background:#F6E3A1!important}
+html:root:root:root body #scroll-to-top, html:root:root:root body #scroll-to-top{background:var(--y-sun)!important;color:var(--y-ink)!important}
+/* easy-connect bar */
+.y-cc{background:var(--y-ink);color:#fff;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;padding:12px 16px;font:500 14px/1.3 inherit}
+.y-cc a{color:#fff!important;text-decoration:none;display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
+.y-cc a:hover{background:rgba(255,255,255,.08)}
+.y-cc a.y-wa{background:var(--y-wa);border-color:var(--y-wa)}
+.y-cc span.y-note{color:#FFE48A;padding:6px 0}
+@media(max-width:600px){.y-cc{gap:8px;font-size:13px}.y-cc a{padding:6px 10px}.y-cc .y-note{display:none}}
+/* round 2 – beat the live theme's own !important rules */
+html:root:root:root body .gvs .gvs-cta, html:root:root:root body .gvs .gvs-slide .gvs-cta{background:var(--y-sun)!important;color:var(--y-ink)!important}
+html:root:root:root body .elementor-13 .elementor-element.elementor-element-eb4bb26, html:root:root:root body .elementor-element-eb4bb26 .elementor-element{background:#FFE9A3!important;background-image:none!important;border-top:1px solid var(--y-line);border-bottom:1px solid var(--y-line)}
+html:root:root:root body .elementor-element-eb4bb26 .offer-item, html:root:root:root body .elementor-element-eb4bb26 *{color:var(--y-ink)!important}
+html:root:root:root body .elementor-13 a.elementor-button, html:root:root:root body .elementor-13 a.elementor-button *{background-color:var(--y-sun)!important;background-image:none!important;color:var(--y-ink)!important}
+html:root:root:root body .elementor-13 .elementor-element-27fdb8d a.elementor-button, html:root:root:root body .elementor-13 .elementor-element-27fdb8d a.elementor-button *{background-color:var(--y-ink)!important;color:#FFF6D6!important}
+html:root:root:root body .elementor-13 a.elementor-button span{background:transparent!important}
+html:root:root:root body .elementor-13 .elementor-element-27fdb8d a.elementor-button span{background:transparent!important}
+html:root:root:root body [data-id="da33c6a"] > .e-con-inner, html:root:root:root body [data-id="da33c6a"] .e-con-boxed > .e-con-inner{background:var(--y-butter)!important;border-color:var(--y-line)!important}
+html:root:root:root body .site-footer p, html:root:root:root body .site-footer .textwidget, html:root:root:root body .site-footer .widget *{color:var(--y-ink)!important;opacity:1!important}
+html:root:root:root body .site-header .header-search-icon, html:root:root:root body .site-header .woostify-svg-icon svg{color:var(--y-ink)!important;fill:currentColor}
+html:root:root:root body ul.products li.product a.loop-add-to-cart-btn:hover{background:var(--y-sun)!important;border-color:var(--y-sun)!important;color:var(--y-ink)!important}
+html:root:root:root body .gvs .gvs-slide{background-color:var(--y-butter)!important}
+
+html:root:root:root body .site-footer p.wp-block-paragraph, html:root:root:root body .site-footer p{color:var(--y-ink2)!important;opacity:1!important}
+@media(max-width:600px){.y-cc{flex-wrap:nowrap;gap:6px;padding:8px}.y-cc a{font-size:12px;padding:6px 10px;white-space:nowrap}.y-cc a[href^="mailto"]{display:none}}
+
+html:root:root:root body #colophon .site-footer-widget p.wp-block-paragraph, html:root:root:root body #colophon p{color:var(--y-ink2)!important}
+
+/* hero slider controls work in the sample */
+.gvs-dots button{cursor:pointer}
+.y-sample{position:fixed;left:12px;bottom:12px;z-index:9999;background:#1E1B16;color:#FFE48A;font:600 12px/1.2 system-ui,sans-serif;padding:8px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
